@@ -1,0 +1,357 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffe4ef">
+    <title>For My Girl ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="hearts">❤️ 💗 💕 💖 ❤️ 💗 💞</div>
+
+    <main class="container">
+
+        <!-- PAGE 1: WELCOME -->
+        <section id="welcomePage">
+            <div class="decoration">♡</div>
+            <h1>♡ Hello, My Love ♡</h1>
+
+            <div class="big-heart">💗</div>
+
+            <p>Welcome to your little world, beautiful.</p>
+
+            <p>
+                I made something special just for you.
+                Every little part of this website comes
+                from my heart. 🥺
+            </p>
+
+            <p>But before you enter, you have to pass
+                a little love test. 💗</p>
+
+            <button onclick="startQuiz()">
+                Start Our Little Adventure ❤️
+            </button>
+        </section>
+
+        <!-- PAGE 2: PASSWORD -->
+        <section id="passwordPage" class="hidden">
+
+            <h1>🔐 Secret Password</h1>
+
+            <p>What's our secret password, my love?</p>
+
+            <input type="password" id="passwordInput"
+                placeholder="Enter password...">
+
+            <button onclick="checkPassword()">Unlock ❤️</button>
+
+            <p id="passwordMessage" class="message"></p>
+
+        </section>
+
+        <!-- PAGE 3: MONTHSARY -->
+        <section id="monthsaryPage" class="hidden">
+
+            <h1>📅 Our Special Day</h1>
+
+            <p>When is our monthsary, my love?</p>
+
+            <input type="date" id="monthsaryInput">
+
+            <button onclick="checkMonthsary()">Submit ❤️</button>
+
+            <p id="monthsaryMessage" class="message"></p>
+
+        </section>
+
+        <!-- PAGE 4: FAVORITE FOOD -->
+        <section id="foodPage" class="hidden">
+
+            <h1>🍖 One Last Question!</h1>
+
+            <p>If you really love me, what's my favorite ulam?</p>
+
+            <input type="text" id="foodInput"
+                placeholder="Enter your answer...">
+
+            <button onclick="checkFood()">Submit ❤️</button>
+
+            <p id="foodMessage" class="message"></p>
+
+        </section>
+
+        <!-- PAGE 5: SUCCESS -->
+        <section id="lovePage" class="hidden">
+
+            <h1>YOU PASSED! ❤️</h1>
+
+            <div class="big-heart">💗</div>
+
+            <p>
+                AWWW! You really know me, my love!
+                I'm so lucky to have you. 🥺
+            </p>
+
+            <p>But wait, baby... I still have so many things to show you.</p>
+
+            <button onclick="showPage('galleryPage')">
+                Continue, My Love 💕
+            </button>
+
+        </section>
+
+        <!-- PAGE 6: LOVE GALLERY -->
+        <section id="galleryPage" class="hidden">
+
+            <h1>♡ My Beautiful Girl ♡</h1>
+
+            <p class="subtitle">
+                A little collection of reasons why you're special to me.
+            </p>
+
+            <div class="memory-grid">
+
+                <div class="memory-card">
+                    <div class="memory-icon">🌷</div>
+                    <h3>Your Beautiful Smile</h3>
+                    <p>That beautiful smile of yours makes my whole world brighter. ❤️</p>
+                </div>
+
+                <div class="memory-card">
+                    <div class="memory-icon">🥺</div>
+                    <h3>My Pretty Girl</h3>
+                    <p>How can someone be this pretty? You never fail to amaze me.</p>
+                </div>
+
+                <div class="memory-card">
+                    <div class="memory-icon">💗</div>
+                    <h3>My Favorite Person</h3>
+                    <p>Every moment with you is another reason to fall in love again.</p>
+                </div>
+
+            </div>
+
+            <div class="love-letter">
+
+                <h2>♡ Why You're So Beautiful ♡</h2>
+
+                <p>
+                    Baby, I hope you see yourself the way I see you.
+                    You're genuinely one of the most beautiful people in my world.
+                </p>
+
+                <p>
+                    Your smile is something I could look at forever.
+                    Your eyes are so lovely, and even the smallest
+                    things you do make you special to me.
+                </p>
+
+                <p>
+                    But what makes you even more beautiful is the
+                    person you are inside. Your heart, your personality,
+                    and all those little things that make you uniquely YOU.
+                </p>
+
+                <h2>You're my favorite kind of beautiful. 💗</h2>
+
+            </div>
+
+            <button onclick="showPage('letterPage')">
+                Read My Heartfelt Letter 💌
+            </button>
+
+        </section>
+
+        <!-- PAGE 7: LOVE LETTER -->
+        <section id="letterPage" class="hidden">
+
+            <h1>💌 A Letter From My Heart</h1>
+
+            <div class="love-letter">
+
+                <h2>To My Dearest Love,</h2>
+
+                <p>
+                    Hi, baby. If you're reading this, I just want
+                    you to know that this entire little website
+                    was made with you in mind.
+                </p>
+
+                <p>
+                    Sometimes I don't know how to put everything
+                    I feel into words. There are so many things
+                    I want to tell you and so many ways I wish
+                    I could show you how much you mean to me.
+                </p>
+
+                <p>
+                    First of all, thank you for coming into my life.
+                    Thank you for making ordinary days feel special.
+                    Thank you for every smile, every laugh,
+                    and every little moment we share.
+                </p>
+
+                <p>
+                    I know we're not perfect. We might have
+                    misunderstandings and difficult days.
+                    But I hope we always choose to understand
+                    each other and keep growing together.
+                </p>
+
+                <p>
+                    I want to be someone you can run to when
+                    you're tired. Someone who listens when
+                    you need to talk. Someone who reminds you
+                    that you're loved.
+                </p>
+
+                <p>
+                    I want more memories, more laughter,
+                    more adventures, and more reasons
+                    to smile with you.
+                </p>
+
+                <p>
+                    You are precious to me. You deserve genuine
+                    love, patience, kindness, and all the beautiful
+                    things this world has to offer.
+                </p>
+
+                <h2>I LOVE YOU SO MUCH, MY PRETTY GIRL. ❤️</h2>
+
+                <p class="signature">
+                    Forever yours,<br>
+                    Your favorite person. 💗
+                </p>
+
+            </div>
+
+            <button onclick="showPage('reasonsPage')">
+                One More Thing, Baby 💕
+            </button>
+
+        </section>
+
+        <!-- PAGE 8: REASONS -->
+        <section id="reasonsPage" class="hidden">
+
+            <h1>♡ Little Reasons Why I Love You ♡</h1>
+
+            <p>There are a million reasons, but here are just a few.</p>
+
+            <div class="reasons-grid">
+
+                <div class="reason-card">
+                    💗
+                    <h3>Your Smile</h3>
+                    <p>Because it makes even my hardest days brighter.</p>
+                </div>
+
+                <div class="reason-card">
+                    🥺
+                    <h3>Your Personality</h3>
+                    <p>Because being yourself is one of my favorite things.</p>
+                </div>
+
+                <div class="reason-card">
+                    🌷
+                    <h3>Your Kind Heart</h3>
+                    <p>Because the way you care makes you so special.</p>
+                </div>
+
+                <div class="reason-card">
+                    💕
+                    <h3>Your Laugh</h3>
+                    <p>Because hearing it makes me happy too.</p>
+                </div>
+
+                <div class="reason-card">
+                    🫶
+                    <h3>Your Presence</h3>
+                    <p>Because ordinary moments are better with you.</p>
+                </div>
+
+                <div class="reason-card">
+                    ❤️
+                    <h3>Simply YOU</h3>
+                    <p>Because I don't need a reason to appreciate you.</p>
+                </div>
+
+            </div>
+
+            <button onclick="showPage('surprisePage')">
+                Open Your Final Surprise 🎁
+            </button>
+
+        </section>
+
+        <!-- PAGE 9: FINAL SURPRISE -->
+        <section id="surprisePage" class="hidden">
+
+            <h1>🎁 One Last Surprise</h1>
+
+            <p>
+                Baby, there's something waiting for you
+                inside this little envelope.
+            </p>
+
+            <div class="envelope"
+                onclick="openLetter()"
+                role="button"
+                tabindex="0"
+                onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openLetter();}">
+                💌
+                <p>Tap to open</p>
+            </div>
+
+            <div id="secretMessage" class="hidden love-letter">
+
+                <h2>♡ My Promise To You ♡</h2>
+
+                <p>
+                    I cannot promise that every day will be perfect,
+                    but I can promise to keep trying, keep understanding,
+                    and keep choosing to love you.
+                </p>
+
+                <p>
+                    I hope we get to experience countless beautiful
+                    moments together. I hope we continue to laugh,
+                    dream, grow, and make memories.
+                </p>
+
+                <h2>
+                    You're my favorite person.
+                    Today, tomorrow, and always. ❤️
+                </h2>
+
+                <p>I LOVE YOU, BABY! 💗</p>
+
+            </div>
+
+            <p class="final-message">
+                Made with all my love, just for you. ♡
+            </p>
+
+            <button onclick="restartWebsite()">
+                Start Our Love Story Again 💞
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Made with ❤️ and lots of love.</p>
+        <p>For my one and only girl. ♡</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
